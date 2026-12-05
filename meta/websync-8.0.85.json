@@ -73,20 +73,20 @@
   "whipser": {
     "cpu": {
       "folder": "whispercpu",
-      "fileName": "whisper.cpp-windows-x64-cpu-1.8.4.zip",
-      "url": "https://huggingface.co/amsyncuser/amext/resolve/main/extdata/whisper.cpp-windows-x64-cpu-1.8.4.zip",
+      "fileName": "whisper.cpp-windows-x64-cpu-1.9.6.zip",
+      "url": "https://huggingface.co/amsyncuser/amext/resolve/main/extdata/whisper.cpp-windows-x64-cpu-1.9.6.zip",
       "urlAlt": "",
       "desc": "AI자막 CPU모듈",
-      "version": "1.8.4",
+      "version": "1.9.6",
       "syncType": "Folder"
     },
     "cublas": {
       "folder": "whispercublas",
-      "fileName": "whisper.cpp-windows-x64-cublas-1.8.4.zip",
-      "url": "https://huggingface.co/amsyncuser/amext/resolve/main/extdata/whisper.cpp-windows-x64-cublas-1.8.4.zip",
+      "fileName": "whisper.cpp-windows-x64-cublas-1.9.6.zip",
+      "url": "https://huggingface.co/amsyncuser/amext/resolve/main/extdata/whisper.cpp-windows-x64-cublas-1.9.6.zip",
       "urlAlt": "",
       "desc": "AI자막 GPU모듈",
-      "version": "1.8.4",
+      "version": "1.9.6",
       "syncType": "Folder"
     },
     "vulkan": {
